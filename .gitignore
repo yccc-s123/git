@@ -1,0 +1,16 @@
+# WorkBuddy project data
+.workbuddy/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Dependencies & build output
+node_modules/
+dist/
+build/
+*.log
+.env
+.env.local
